@@ -12,6 +12,10 @@ We provide several sample apps built with both [SwiftUI](https://developer.apple
 
 - A straightforward SwiftUI application demonstrating inference on a single image selected from the user's photo library using an [Ultralytics YOLO](https://docs.ultralytics.com/models/) Core ML model.
 
+### YOLO-Classifier-SwiftUI
+
+- A lightweight SwiftUI sample that loads a YOLO classification `.mlpackage`, lets you pick a still image, and surfaces the top-1/top-5 predictions with confidence scores.
+
 ### YOLO-Single-Image-UIKit
 
 - A simple UIKit application showcasing inference on a single image chosen from the photo library, powered by an Ultralytics YOLO Core ML model.
